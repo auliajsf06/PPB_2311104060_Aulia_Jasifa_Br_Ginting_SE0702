@@ -1,11 +1,10 @@
 void main() {
-  // Variabel dinamis tanpa inisialisasi tipe data
+  // variabel dinamis tanpa inisialisasi data
   // var name = "Aulia";
   // var age = 20;
-  // print("Nama : $name, Umur : $age");
+  // print("Name : $name, Umur : $age");
 
-  String name = "Aulia";
-  int age = 20;
-
-  print("Nama : $name, Umur :$age");
+  String name = "Jasifa";
+  int age = 21;
+  print("Nama: $name,Umur:$age");
 }

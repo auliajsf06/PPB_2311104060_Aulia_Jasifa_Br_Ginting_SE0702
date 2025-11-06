@@ -114,42 +114,7 @@ class _ImagePickerScreenState extends State<ImagePickerScreen> {
                 child: _selectedImage != null
                     ? ClipRRect(
                         borderRadius: BorderRadius.circular(10),
-                        child: Stack(
-                          children: [
-                            // Gambar background dengan opacity
-                            Opacity(
-                              opacity: 0.3,
-                              child: Image.file(
-                                _selectedImage!,
-                                width: double.infinity,
-                                height: double.infinity,
-                                fit: BoxFit.cover,
-                              ),
-                            ),
-                            // Icon dan text tetap ditampilkan di atas
-                            Center(
-                              child: Column(
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                children: [
-                                  Icon(
-                                    Icons.image_outlined,
-                                    size: 80,
-                                    color: Colors.grey[700],
-                                  ),
-                                  const SizedBox(height: 10),
-                                  Text(
-                                    'Gambar terpilih',
-                                    style: TextStyle(
-                                      color: Colors.grey[800],
-                                      fontSize: 16,
-                                      fontWeight: FontWeight.w500,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          ],
-                        ),
+                        child: Image.file(_selectedImage!, fit: BoxFit.cover),
                       )
                     : Column(
                         mainAxisAlignment: MainAxisAlignment.center,
